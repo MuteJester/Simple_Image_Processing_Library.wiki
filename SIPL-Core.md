@@ -643,6 +643,18 @@ Usage:
 
 	`MyImage.Quarantine_Pixel(pixel const &sample, const float max_difference, const char *mode, const int Alter);`
 
+Example:
+ in the examples below the selected pixel to quarantine is a red pixel.
+
+Original Image:
+![Alt text](https://github.com/MuteJester/Cpp_Simple_Image_Processing_Library/blob/master/Examples/Image5.jpg)
+
+Keep_Self Example:
+![Alt text](https://github.com/MuteJester/Cpp_Simple_Image_Processing_Library/blob/master/Examples/Keep_Self%20Red.jpg)
+
+Drop_Self Example:
+![Alt text](https://github.com/MuteJester/Cpp_Simple_Image_Processing_Library/blob/master/Examples/Drop_Self%20red.jpg)
+
 
 
 * Figure_Detection(Alpha Version)
