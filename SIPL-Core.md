@@ -570,8 +570,11 @@ taken when the algorithm tries to recognize if it is looking at a face or not.
 the algorithm uses real time data without comparing to eigenface or templates from memory nor any kind
 of AI.
 
-Example :
+Examples :
 ![Alt text](https://github.com/MuteJester/Cpp-Image-Handle-Class/blob/master/Examples/FaceDetectionEX.jpg  )
+![Alt text](https://github.com/MuteJester/Cpp_Simple_Image_Processing_Library/blob/master/Examples/FaceD2NoDEbug.jpg)
+![Alt text](https://github.com/MuteJester/Cpp_Simple_Image_Processing_Library/blob/master/Examples/FaceDE2Debug.jpg  )
+![Alt text](https://github.com/MuteJester/Cpp_Simple_Image_Processing_Library/blob/master/Examples/FaceDNODEBUG3.jpg )
 
 
 * Edge Detection
