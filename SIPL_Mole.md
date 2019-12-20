@@ -162,7 +162,7 @@ in order to get all alive stamps id's use : `ObjectName.Print_Existing_Stamp_ID(
 
 
 
-_Writing Canvas To Project Directory_
+__Writing Canvas To Project Directory__
 
 In any given time you can write you current process as a .jpg image to you project directory
 
