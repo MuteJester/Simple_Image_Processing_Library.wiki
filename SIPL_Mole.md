@@ -11,25 +11,23 @@ First of all an example of a main with a basic usage of MOLE:
 
       int main(void) {
 
-	Color_Palette CSET;
-	Mole test(1500, 1500, CSET.Black);
-	test.SetMoleColor(CSET.Azure);
-	test.Set_Mole_Position(750, 450);
-	for (int i = 0; i < 100; i++) {
-		k[i] = sin(i+1);
-	}
+	Color_Palette CSET;  //creating a color palette for color choosing 
+	Mole test(1500, 1500, CSET.Black);  //creating a Mole object with a 1500X1500 frame with a black background
+	test.SetMoleColor(CSET.Azure);  //setting the mole color to azure
+	test.Set_Mole_Position(750, 450);  //setting the mole's position 
+	
+	test.SetLineWidth(2);  //setting the width of the trail the mole will draw to 2
 
-	test.SetLineWidth(0);
-	for (int i = 0; i < 550; i++) {
-		test.GoForward(450);
-		test.TurnLeft(175);
-		test.SetMoleColor(CSET.Color_Serial_Number[i % 135 +2]);
+	for (int i = 0; i < 550; i++) { 
+		test.GoForward(450);//telling the mole to go forward 450 steps towards current angle (starting default 90)
+		test.TurnLeft(175);//after 450 step turn left 175 degrees 
+		test.SetMoleColor(CSET.Color_Serial_Number[i % 135 +2]);//change mole color (more about color usage at color wiki)
 		
 	}
 
 
-	test.Write_Canvas("Test");
-	system("Test.jpg");
+	test.Write_Canvas("Test"); //Saving the canvas at project directory as Test.jpg 
+	system("Test.jpg"); //opening out saved image trough cmd
 	return 1;}
 
 ![](https://github.com/MuteJester/Cpp_Simple_Image_Processing_Library/blob/master/Examples/MoleExample3.jpg)
@@ -119,7 +117,7 @@ The Mole works like a person with a paint bucket on his back, the paint bucket k
 moving that way a trail is left any where the person has been.
 The same idea is implemented by the Mole object.
 
-Example: `ObjectName.GoForward(50)` 
+Example: `ObjectName.GoForward(50)  Or  ObjetName.GoBackward(20)` 
 
 that way we just moved our mole from our current position 50 step forward ,where is forward you ask ?
 well mole start at 0 or 2p degrees towards the right of the image, the mole will go 50 steps left and draw
@@ -132,8 +130,11 @@ Example: `ObjectName.TurnRight(90)`
 Example_B: `ObjectName.TurnLeft(31)`
 
 Note: not specifying an angle will automatically move the angle +90 degrees  .
-Note: You can also hard-set any angle by calling to angle set method 
+Note: You can also hard-set any angle in radians by calling to angle set method 
 example: `Object_Name.Set_Angle_Radians(30*180/PI)`
+
+Also available is the TurnAround method which will flip the direction the mole is looking at.
+Use: `ObjectName.TurnAround();`  
 
 
 
@@ -148,7 +149,7 @@ A stamp can be removed at any time by calling the remove method specifying the i
 
 example of stamp creation and removal:
 
-`ObjectName.StampMole(4)  'or just' ObjectName.StampMole() `
+`ObjectName.StampMole(4,Palette.Red)  'or just' ObjectName.StampMole(Palette.Azure) `
 
 removal:
 
