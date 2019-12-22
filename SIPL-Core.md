@@ -659,12 +659,17 @@ Drop_Self Example:
 
 * Figure_Detection(Alpha Version)
 
-This Method takes as argument distance threshold and a color threshold , the color distance indicates how different pixels 
+This Method takes as argument a distance threshold value ,a color threshold value , and the hardness of the thresholding method explained above , the color distance indicates how different pixels 
 needs to be to count as different ,and the distance threshold value is the distances that if 2 similar pixel share 
 they are group as one object .
 
 Usage:
 
-	`MyImage.Figure_Detection(int const &blob_distance_treshold, int const &color_distance_treshold);`
+	`MyImage.Figure_Detection(int const &blob_distance_treshold, int const &color_distance_treshold,int const &Thresholding_level);`
 
- 
+Examples:
+
+![Alt text](https://github.com/MuteJester/Cpp_Simple_Image_Processing_Library/blob/master/Examples/OD%20example%204.jpg)
+![Alt text](https://github.com/MuteJester/Cpp_Simple_Image_Processing_Library/blob/master/Examples/OD%20example%203.jpg)
+![Alt text](https://github.com/MuteJester/Cpp_Simple_Image_Processing_Library/blob/master/Examples/OD%20example%202.jpg)
+ ![Alt text](https://github.com/MuteJester/Cpp_Simple_Image_Processing_Library/blob/master/Examples/OD%20example%201.jpg)
