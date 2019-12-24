@@ -577,6 +577,50 @@ Examples :
 ![Alt text](https://github.com/MuteJester/Cpp_Simple_Image_Processing_Library/blob/master/Examples/FaceDNODEBUG3.jpg )
 
 
+*Image Segmentation
+
+Usage:
+        `MyImage.Image_Segmentation(3, 200, 1);`
+
+The method takes as arguments 3 integer values,int const &k, int const &iterations, int const &alter, the first one is the amount of segments the algorithm will divide the image into , the number of iterations the machine learning algorithm will iterate before deciding the segments , the higher the number the longer it will take to compute but the more accurate the result will be,and lastly an alter value that is no different then any other method ,if passed 1 as alter argument the image data will be modified ,any other number wont change the method functionality and only the pixel matrix of the Image object will be edited.
+
+Examples:
+
+Original Image: ![Alt text](https://github.com/MuteJester/Cpp-Image-Handle-Class/blob/master/Examples/Image5.jpg)
+
+Segmentation Using K = {2,3,4,5,8,16} - 
+
+![Alt text](https://github.com/MuteJester/Cpp_Simple_Image_Processing_Library/blob/master/Examples/Kmeans%202-16.jpeg)
+
+
+
+* Getting Average Color Palette
+
+Useage:
+
+ `MyImage.Write_Average_Color_Palette(8);`
+ 
+ The method takes an integer as argument ,depending on the value the method will use machine learning in order  to find the passed value amount of dominant colors in the image , the method will output a .jpg image representing the average color palette of the image loaded on objects memory.
+
+ 
+ Examples:
+ 
+ Original Image: ![Alt text](https://github.com/MuteJester/Cpp-Image-Handle-Class/blob/master/Examples/Image5.jpg)
+ 
+ Palettes of images 4,8 and 16 average colors:
+ 
+4:![Alt text](https://github.com/MuteJester/Cpp_Simple_Image_Processing_Library/blob/master/Examples/Average_4_Color_Palette.jpg)
+8:![Alt text](https://github.com/MuteJester/Cpp_Simple_Image_Processing_Library/blob/master/Examples/Average_8_Color_Palette.jpg)
+16:![Alt text](https://github.com/MuteJester/Cpp_Simple_Image_Processing_Library/blob/master/Examples/Average_16_Color_Palette.jpg)
+
+
+ 
+       
+
+
+
+
+
 * Edge Detection
 
 Usage:
