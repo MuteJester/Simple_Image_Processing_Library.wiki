@@ -113,3 +113,42 @@ the following will print to console all currently loaded edges.
 
 * Create an object of class Interval_Graph
 
+`Interval_Graph Interval(5)`
+
+the following will initiate an object that can hold up to 5 intervals , please specify via constructor the maximum amount of edges you are interested to load into memory.  
+
+* Adding intervals:
+
+`Interval.Add_Interval(4,9);`
+
+the following will add an interval to objects memory ,keep in mind that after passing the maximum amount that was set in the objects constructor this operation will do nothing in order to avoid compilation errors.
+
+* Reviewing Loaded Intervals:
+
+`Interval.Print_Graph_Intervals()`
+
+the following will print to console all currently loaded intervals in the method calling object.
+
+* Updating/Registering objects graph information 
+
+`Interval.Run_Analysis()`
+
+the following method needs to be called at list ones in order to register all the information about the graph in the object ,before calling this method all the values of graphs attributes are zero, after calling this method calculation will be done and all the attributes will be updated accordingly, if after first call of this method more vertices are added ,graphs attributes may change ,so its recommended after any change in vertices to run this method once more in order to update the attribute values.
+
+* Printing Adjacency Matrix :
+
+`Interval.Print_Adjacency_Matrix()`
+
+the following method will print to console the adjacency matrix of currently loaded graph in the object.
+
+* Printing Graph Attributes
+
+`Interval.Print_Graph_Stats();`
+
+the following method will print to console current status of objects attributes.
+
+* Creating an illustration of the interval graph:
+
+`Interval.Output_Graph_Image();`
+
+the following method will create an Illustration of the graph loaded in the object by drawing the intervals on a Cartesian coordinate system along with all the graphs attributes . 
