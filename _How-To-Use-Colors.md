@@ -6,8 +6,11 @@ __Usage__
  create and object of type Color_Palette .
 calling one of Color_Palette objects members will return a color.
 for example: setting a pixel to a red color;
+
 pixel test;
+
 Color_Palette Colors;
+
 
 test = Colors.Red;
 
@@ -16,8 +19,11 @@ now test has the RGB value of the color red.
 Each Color_Palette object aside of all the colors contains a static arrays of int
 each color has a serial number register in the array.
 for example:
+
 Black = 0;
+
 White  = 1;
+
 .
 .
 .
